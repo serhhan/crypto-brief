@@ -4,7 +4,11 @@ Developments in decentralized finance, stablecoin payments and digital asset len
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-44 distinct developments, newest first.
+45 distinct developments, newest first.
+
+- [Celo launches FX Alliance with currency dashboard planned for Q1 2027](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | 28 Nov 2026 | Yield Dispatch
+
+  The new group names nine founding members and plans corridor\-level prices, spreads and liquidity reporting, while the dashboard and market report remain future deliverables\.
 
 - [Binance Pay, DK Bank and Tether sign non\-binding Bhutan payments MOU](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | 28 Nov 2026 | Yield Dispatch
 

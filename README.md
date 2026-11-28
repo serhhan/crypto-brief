@@ -6,13 +6,13 @@ Updated 28 Nov 2026.
 
 [Dated edition](archive/2026-11-28.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
-## Binance Pay, DK Bank and Tether sign non\-binding Bhutan payments MOU
+## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 
-The November 28 agreement would promote USD₮ payments on an existing merchant network, while implementation, timing and rebate terms remain subject to final agreement\.
+The new group names nine founding members and plans corridor\-level prices, spreads and liquidity reporting, while the dashboard and market report remain future deliverables\.
 
-[Yield Dispatch](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | Published 28 Nov 2026
+[Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | Published 28 Nov 2026
 
-Sources: [Yield Dispatch](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | [www\.prnewswire\.com](https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html)
+Sources: [Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | [celo\.org](https://celo.org/blog/celo-core-co.-launches-the-celo-fx-alliance-to-grow-onchain-fx-between-the-world%E2%80%99s-local-currencies)
 
 ## Draft EIP\-8369 separates Profile 2 fee checks from per\-gas caps
 
