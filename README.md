@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 28 Nov 2026.
+Updated 29 Nov 2026.
 
-[Dated edition](archive/2026-11-28.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-11-29.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 
