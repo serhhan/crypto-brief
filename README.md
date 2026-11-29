@@ -14,6 +14,14 @@ The new group names nine founding members and plans corridor\-level prices, spre
 
 Sources: [Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | [celo\.org](https://celo.org/blog/celo-core-co.-launches-the-celo-fx-alliance-to-grow-onchain-fx-between-the-world%E2%80%99s-local-currencies)
 
+## Binance Pay, DK Bank and Tether sign non\-binding Bhutan payments MOU
+
+The November 28 agreement would promote USD₮ payments on an existing merchant network, while implementation, timing and rebate terms remain subject to final agreement\.
+
+[Yield Dispatch](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | Published 28 Nov 2026
+
+Sources: [Yield Dispatch](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | [www\.prnewswire\.com](https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html)
+
 ## Draft EIP\-8369 separates Profile 2 fee checks from per\-gas caps
 
 The November 28 reference\-model revision uses EIP\-8141’s transaction\-wide fee check and clarifies the payer balance required during replay\.
@@ -37,11 +45,3 @@ MEXC’s calendar lists WBT for November 27 removal after a November 24 ST date,
 [Chain Minute](https://chainminute.com/news/dbe3c91c-278b-458e-a89c-1e28b6549f15?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=dbe3c91c-278b-458e-a89c-1e28b6549f15) | Published 27 Nov 2026
 
 Sources: [Chain Minute](https://chainminute.com/news/dbe3c91c-278b-458e-a89c-1e28b6549f15?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=dbe3c91c-278b-458e-a89c-1e28b6549f15) | [www\.mexc\.com](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-november-2026-17827791539508) | [www\.tradingview\.com](https://www.tradingview.com/news/coinmarketcal%3Aeefe7e8d2094b%3A0-whitebit-coin-mexc-delists-wbt-27-nov-2026/)
-
-## South Korea’s FSC outlines stablecoin licensing in planned digital\-asset bill
-
-The FSC’s November 24 proposal separates stablecoin issuer licensing, issuance\-plan approval and service\-provider permissions; enactment remains a legislative step\.
-
-[Yield Dispatch](https://yielddispatch.com/news/a41ebffa-73b8-45c8-8f0d-dbeb6278c8f1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=a41ebffa-73b8-45c8-8f0d-dbeb6278c8f1) | Published 26 Nov 2026
-
-Sources: [Yield Dispatch](https://yielddispatch.com/news/a41ebffa-73b8-45c8-8f0d-dbeb6278c8f1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=a41ebffa-73b8-45c8-8f0d-dbeb6278c8f1) | [www\.fsc\.go\.kr](https://www.fsc.go.kr/eng/pr010101/88214)
