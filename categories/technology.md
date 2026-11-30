@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-79 distinct developments, newest first.
+80 distinct developments, newest first.
+
+- [Ethereum’s Glamsterdam meta enters Last Call with December 31 deadline](https://forkbrief.com/news/6cc0c739-8d47-4bba-aecb-d0be77d1840c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=6cc0c739-8d47-4bba-aecb-d0be77d1840c) | 30 Nov 2026 | Fork Brief
+
+  November 30 revisions set a December 31 review deadline for the Glamsterdam meta document and EIP\-7688, while the mainnet activation row remains blank\.
 
 - [EIP\-7928 clarifies read\-only withdrawal and consolidation queue slots](https://forkbrief.com/news/e3aa565f-903c-4c51-8850-524187098311?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3aa565f-903c-4c51-8850-524187098311) | 30 Nov 2026 | Fork Brief
 
