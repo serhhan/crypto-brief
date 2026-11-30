@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 29 Nov 2026.
+Updated 30 Nov 2026.
 
-[Dated edition](archive/2026-11-29.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-11-30.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 
@@ -37,11 +37,3 @@ The November 27 draft revision separates inclusion\-list satisfaction from execu
 [Fork Brief](https://forkbrief.com/news/b45fb1ed-5b78-4d3a-83de-7317d9c6fde5?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=b45fb1ed-5b78-4d3a-83de-7317d9c6fde5) | Published 27 Nov 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/b45fb1ed-5b78-4d3a-83de-7317d9c6fde5?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=b45fb1ed-5b78-4d3a-83de-7317d9c6fde5) | [github\.com](https://github.com/ethereum/EIPs/commit/fbc43ec3a187f0b3dd448e995a041227f4baa7b1) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/fbc43ec3a187f0b3dd448e995a041227f4baa7b1/EIPS/eip-7805.md)
-
-## MEXC lists WBT for November 27 delisting in ST calendar
-
-MEXC’s calendar lists WBT for November 27 removal after a November 24 ST date, with separate conditions for trading, Convert and withdrawals\.
-
-[Chain Minute](https://chainminute.com/news/dbe3c91c-278b-458e-a89c-1e28b6549f15?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=dbe3c91c-278b-458e-a89c-1e28b6549f15) | Published 27 Nov 2026
-
-Sources: [Chain Minute](https://chainminute.com/news/dbe3c91c-278b-458e-a89c-1e28b6549f15?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=dbe3c91c-278b-458e-a89c-1e28b6549f15) | [www\.mexc\.com](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-november-2026-17827791539508) | [www\.tradingview\.com](https://www.tradingview.com/news/coinmarketcal%3Aeefe7e8d2094b%3A0-whitebit-coin-mexc-delists-wbt-27-nov-2026/)
