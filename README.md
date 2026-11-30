@@ -6,6 +6,14 @@ Updated 30 Nov 2026.
 
 [Dated edition](archive/2026-11-30.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## EIP\-8526 draft adds a per\-type Keccak choice for SSZ Merkle trees
+
+A new Ethereum Core draft proposes a hash keyword for SSZ composite types, preserving serialization and tree positions while changing opted\-in roots and verifier requirements\.
+
+[Fork Brief](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | Published 30 Nov 2026
+
+Sources: [Fork Brief](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | [github\.com](https://github.com/ethereum/EIPs/commit/93a956de60046a8d26f3920b4aba3c73df6d9781) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/93a956de60046a8d26f3920b4aba3c73df6d9781/EIPS/eip-8526.md)
+
 ## Ethereum’s Glamsterdam meta enters Last Call with December 31 deadline
 
 November 30 revisions set a December 31 review deadline for the Glamsterdam meta document and EIP\-7688, while the mainnet activation row remains blank\.
@@ -13,14 +21,6 @@ November 30 revisions set a December 31 review deadline for the Glamsterdam meta
 [Fork Brief](https://forkbrief.com/news/6cc0c739-8d47-4bba-aecb-d0be77d1840c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=6cc0c739-8d47-4bba-aecb-d0be77d1840c) | Published 30 Nov 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/6cc0c739-8d47-4bba-aecb-d0be77d1840c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=6cc0c739-8d47-4bba-aecb-d0be77d1840c) | [github\.com](https://github.com/ethereum/EIPs/commit/8df5e3ceeb668bbd90522cc6cdbd69c574307981) | [github\.com](https://github.com/ethereum/EIPs/commit/bc0e57f1d9e84344160e9a668f6590bbc3761779)
-
-## EIP\-7928 clarifies read\-only withdrawal and consolidation queue slots
-
-A November 30 specification revision applies existing storage read\/write rules to four queue bookkeeping slots, preserving the distinction between access and a changed value\.
-
-[Fork Brief](https://forkbrief.com/news/e3aa565f-903c-4c51-8850-524187098311?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3aa565f-903c-4c51-8850-524187098311) | Published 30 Nov 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/e3aa565f-903c-4c51-8850-524187098311?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3aa565f-903c-4c51-8850-524187098311) | [github\.com](https://github.com/ethereum/EIPs/commit/4921e3152206def7607c068505c659970702042b) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/4921e3152206def7607c068505c659970702042b/EIPS/eip-7928.md)
 
 ## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 

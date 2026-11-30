@@ -4,7 +4,11 @@ Ethereum proposals, protocol changes and developer explainers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-66 distinct developments, newest first.
+67 distinct developments, newest first.
+
+- [EIP\-8526 draft adds a per\-type Keccak choice for SSZ Merkle trees](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | 30 Nov 2026 | Fork Brief
+
+  A new Ethereum Core draft proposes a hash keyword for SSZ composite types, preserving serialization and tree positions while changing opted\-in roots and verifier requirements\.
 
 - [Ethereum’s Glamsterdam meta enters Last Call with December 31 deadline](https://forkbrief.com/news/6cc0c739-8d47-4bba-aecb-d0be77d1840c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=6cc0c739-8d47-4bba-aecb-d0be77d1840c) | 30 Nov 2026 | Fork Brief
 
