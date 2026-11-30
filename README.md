@@ -6,6 +6,14 @@ Updated 30 Nov 2026.
 
 [Dated edition](archive/2026-11-30.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## EIP\-7928 clarifies read\-only withdrawal and consolidation queue slots
+
+A November 30 specification revision applies existing storage read\/write rules to four queue bookkeeping slots, preserving the distinction between access and a changed value\.
+
+[Fork Brief](https://forkbrief.com/news/e3aa565f-903c-4c51-8850-524187098311?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3aa565f-903c-4c51-8850-524187098311) | Published 30 Nov 2026
+
+Sources: [Fork Brief](https://forkbrief.com/news/e3aa565f-903c-4c51-8850-524187098311?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3aa565f-903c-4c51-8850-524187098311) | [github\.com](https://github.com/ethereum/EIPs/commit/4921e3152206def7607c068505c659970702042b) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/4921e3152206def7607c068505c659970702042b/EIPS/eip-7928.md)
+
 ## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 
 The new group names nine founding members and plans corridor\-level prices, spreads and liquidity reporting, while the dashboard and market report remain future deliverables\.
@@ -29,11 +37,3 @@ The November 28 reference\-model revision uses EIP\-8141’s transaction\-wide f
 [Fork Brief](https://forkbrief.com/news/11e93662-a72b-4d14-ab7f-d753ba4e34a8?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=11e93662-a72b-4d14-ab7f-d753ba4e34a8) | Published 28 Nov 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/11e93662-a72b-4d14-ab7f-d753ba4e34a8?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=11e93662-a72b-4d14-ab7f-d753ba4e34a8) | [github\.com](https://github.com/ethereum/EIPs/commit/97dfa8bcae395f6c2344cb945a7ef73171980939) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/97dfa8bcae395f6c2344cb945a7ef73171980939/EIPS/eip-8369.md)
-
-## Draft EIP\-7805 specifies versioned FOCIL APIs and EMPTY fork\-choice handling
-
-The November 27 draft revision separates inclusion\-list satisfaction from execution validity and specifies versioned Engine API methods\.
-
-[Fork Brief](https://forkbrief.com/news/b45fb1ed-5b78-4d3a-83de-7317d9c6fde5?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=b45fb1ed-5b78-4d3a-83de-7317d9c6fde5) | Published 27 Nov 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/b45fb1ed-5b78-4d3a-83de-7317d9c6fde5?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=b45fb1ed-5b78-4d3a-83de-7317d9c6fde5) | [github\.com](https://github.com/ethereum/EIPs/commit/fbc43ec3a187f0b3dd448e995a041227f4baa7b1) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/fbc43ec3a187f0b3dd448e995a041227f4baa7b1/EIPS/eip-7805.md)

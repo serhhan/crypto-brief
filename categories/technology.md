@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-78 distinct developments, newest first.
+79 distinct developments, newest first.
+
+- [EIP\-7928 clarifies read\-only withdrawal and consolidation queue slots](https://forkbrief.com/news/e3aa565f-903c-4c51-8850-524187098311?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3aa565f-903c-4c51-8850-524187098311) | 30 Nov 2026 | Fork Brief
+
+  A November 30 specification revision applies existing storage read\/write rules to four queue bookkeeping slots, preserving the distinction between access and a changed value\.
 
 - [Draft EIP\-8369 separates Profile 2 fee checks from per\-gas caps](https://forkbrief.com/news/11e93662-a72b-4d14-ab7f-d753ba4e34a8?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=11e93662-a72b-4d14-ab7f-d753ba4e34a8) | 28 Nov 2026 | Fork Brief
 
