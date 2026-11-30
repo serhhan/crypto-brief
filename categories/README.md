@@ -7,7 +7,7 @@ Browse crypto reporting by subject, with article summaries and dated links on ea
 Linked pages contain at least three distinct developments.
 
 - [Markets](market.md) | 49 distinct developments
-- [DeFi and stablecoins](defi.md) | 45 distinct developments
+- [DeFi and stablecoins](defi.md) | 46 distinct developments
 - [Technology](technology.md) | 81 distinct developments
 - [Security](security.md) | 30 distinct developments
 - [Regulation](regulation.md) | 48 distinct developments

@@ -4,7 +4,11 @@ Developments in decentralized finance, stablecoin payments and digital asset len
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-45 distinct developments, newest first.
+46 distinct developments, newest first.
+
+- [Tether announces USDT on Zero with USDT0 technology built into the token](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | 30 Nov 2026 | Yield Dispatch
+
+  Tether says USDT is available on Zero with USDT0 Network technology integrated directly, using the USDT name across supported connections\. The release provides no route\-level fee schedule\.
 
 - [Celo launches FX Alliance with currency dashboard planned for Q1 2027](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | 28 Nov 2026 | Yield Dispatch
 

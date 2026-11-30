@@ -4,7 +4,11 @@ Tether, USDT and related business developments.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-8 distinct developments, newest first.
+9 distinct developments, newest first.
+
+- [Tether announces USDT on Zero with USDT0 technology built into the token](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | 30 Nov 2026 | Yield Dispatch
+
+  Tether says USDT is available on Zero with USDT0 Network technology integrated directly, using the USDT name across supported connections\. The release provides no route\-level fee schedule\.
 
 - [Binance Pay, DK Bank and Tether sign non\-binding Bhutan payments MOU](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | 28 Nov 2026 | Yield Dispatch
 

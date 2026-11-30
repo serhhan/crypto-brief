@@ -6,6 +6,14 @@ Updated 30 Nov 2026.
 
 [Dated edition](archive/2026-11-30.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Tether announces USDT on Zero with USDT0 technology built into the token
+
+Tether says USDT is available on Zero with USDT0 Network technology integrated directly, using the USDT name across supported connections\. The release provides no route\-level fee schedule\.
+
+[Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | Published 30 Nov 2026
+
+Sources: [Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | [tether\.io](https://tether.io/news/zero-blockchain-launches-with-usdt-from-day-0/) | [unchainedcrypto\.com](https://unchainedcrypto.com/tether-puts-cross-chain-transfers-inside-usdt-for-the-first-time-on-a-new-blockchain/)
+
 ## EIP\-8526 draft adds a per\-type Keccak choice for SSZ Merkle trees
 
 A new Ethereum Core draft proposes a hash keyword for SSZ composite types, preserving serialization and tree positions while changing opted\-in roots and verifier requirements\.
@@ -29,11 +37,3 @@ The new group names nine founding members and plans corridor\-level prices, spre
 [Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | Published 28 Nov 2026
 
 Sources: [Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | [celo\.org](https://celo.org/blog/celo-core-co.-launches-the-celo-fx-alliance-to-grow-onchain-fx-between-the-world%E2%80%99s-local-currencies)
-
-## Binance Pay, DK Bank and Tether sign non\-binding Bhutan payments MOU
-
-The November 28 agreement would promote USD₮ payments on an existing merchant network, while implementation, timing and rebate terms remain subject to final agreement\.
-
-[Yield Dispatch](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | Published 28 Nov 2026
-
-Sources: [Yield Dispatch](https://yielddispatch.com/news/492ca334-ebe2-4619-94d4-cdebd559ae65?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=492ca334-ebe2-4619-94d4-cdebd559ae65) | [www\.prnewswire\.com](https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html)
