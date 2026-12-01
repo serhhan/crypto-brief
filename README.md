@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 30 Nov 2026.
+Updated 1 Dec 2026.
 
-[Dated edition](archive/2026-11-30.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-12-01.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## Tether announces USDT on Zero with USDT0 technology built into the token
 
