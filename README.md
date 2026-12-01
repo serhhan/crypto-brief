@@ -6,6 +6,14 @@ Updated 1 Dec 2026.
 
 [Dated edition](archive/2026-12-01.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Zinder 0\.31\.0 requires wallet and explorer projection rebuilds
+
+Zinder 0\.31\.0 changes wallet schema and explorer view storage, separates view construction into a materializer, and requires matched native API components\.
+
+[Fork Brief](https://forkbrief.com/news/83d20cee-529e-44b7-ba26-0e4442fadce9?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=83d20cee-529e-44b7-ba26-0e4442fadce9) | Published 1 Dec 2026
+
+Sources: [Fork Brief](https://forkbrief.com/news/83d20cee-529e-44b7-ba26-0e4442fadce9?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=83d20cee-529e-44b7-ba26-0e4442fadce9) | [forum\.zcashcommunity\.com](https://forum.zcashcommunity.com/t/zf-engineering-update-november-17-30-2026/59803) | [github\.com](https://github.com/ZcashFoundation/zinder/releases/tag/v0.31.0)
+
 ## Tether announces USDT on Zero with USDT0 technology built into the token
 
 Tether says USDT is available on Zero with USDT0 Network technology integrated directly, using the USDT name across supported connections\. The release provides no route\-level fee schedule\.
@@ -21,14 +29,6 @@ A new Ethereum Core draft proposes a hash keyword for SSZ composite types, prese
 [Fork Brief](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | Published 30 Nov 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | [github\.com](https://github.com/ethereum/EIPs/commit/93a956de60046a8d26f3920b4aba3c73df6d9781) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/93a956de60046a8d26f3920b4aba3c73df6d9781/EIPS/eip-8526.md)
-
-## Ethereum’s Glamsterdam meta enters Last Call with December 31 deadline
-
-November 30 revisions set a December 31 review deadline for the Glamsterdam meta document and EIP\-7688, while the mainnet activation row remains blank\.
-
-[Fork Brief](https://forkbrief.com/news/6cc0c739-8d47-4bba-aecb-d0be77d1840c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=6cc0c739-8d47-4bba-aecb-d0be77d1840c) | Published 30 Nov 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/6cc0c739-8d47-4bba-aecb-d0be77d1840c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=6cc0c739-8d47-4bba-aecb-d0be77d1840c) | [github\.com](https://github.com/ethereum/EIPs/commit/8df5e3ceeb668bbd90522cc6cdbd69c574307981) | [github\.com](https://github.com/ethereum/EIPs/commit/bc0e57f1d9e84344160e9a668f6590bbc3761779)
 
 ## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 
