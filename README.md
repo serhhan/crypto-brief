@@ -6,6 +6,14 @@ Updated 1 Dec 2026.
 
 [Dated edition](archive/2026-12-01.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations
+
+Anza’s November 30 bulletin separates Agave 4\.5 upgrade changes from inactive network feature gates, with build\-tool packaging and RPC migration consequences\.
+
+[Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | Published 1 Dec 2026
+
+Sources: [Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | [www\.anza\.xyz](https://www.anza.xyz/blog/solana-mainnet-activation-update-agave-v4-5)
+
 ## Zinder 0\.31\.0 requires wallet and explorer projection rebuilds
 
 Zinder 0\.31\.0 changes wallet schema and explorer view storage, separates view construction into a materializer, and requires matched native API components\.
@@ -21,14 +29,6 @@ Tether says USDT is available on Zero with USDT0 Network technology integrated d
 [Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | Published 30 Nov 2026
 
 Sources: [Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | [tether\.io](https://tether.io/news/zero-blockchain-launches-with-usdt-from-day-0/) | [unchainedcrypto\.com](https://unchainedcrypto.com/tether-puts-cross-chain-transfers-inside-usdt-for-the-first-time-on-a-new-blockchain/)
-
-## EIP\-8526 draft adds a per\-type Keccak choice for SSZ Merkle trees
-
-A new Ethereum Core draft proposes a hash keyword for SSZ composite types, preserving serialization and tree positions while changing opted\-in roots and verifier requirements\.
-
-[Fork Brief](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | Published 30 Nov 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | [github\.com](https://github.com/ethereum/EIPs/commit/93a956de60046a8d26f3920b4aba3c73df6d9781) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/EIPs/93a956de60046a8d26f3920b4aba3c73df6d9781/EIPS/eip-8526.md)
 
 ## Celo launches FX Alliance with currency dashboard planned for Q1 2027
 

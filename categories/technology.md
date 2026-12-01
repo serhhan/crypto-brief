@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-82 distinct developments, newest first.
+83 distinct developments, newest first.
+
+- [Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | 1 Dec 2026 | Fork Brief
+
+  Anza’s November 30 bulletin separates Agave 4\.5 upgrade changes from inactive network feature gates, with build\-tool packaging and RPC migration consequences\.
 
 - [Zinder 0\.31\.0 requires wallet and explorer projection rebuilds](https://forkbrief.com/news/83d20cee-529e-44b7-ba26-0e4442fadce9?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=83d20cee-529e-44b7-ba26-0e4442fadce9) | 1 Dec 2026 | Fork Brief
 
