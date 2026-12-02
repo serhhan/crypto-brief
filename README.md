@@ -6,6 +6,14 @@ Updated 2 Dec 2026.
 
 [Dated edition](archive/2026-12-02.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Guide\: Who controls API3 Curation vault markets and allocations?
+
+API3’s documented owner, curator, allocator and sentinel roles separate market configuration from rebalancing, with different timing for specified changes\.
+
+[Yield Dispatch](https://yielddispatch.com/news/3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929) | Published 2 Dec 2026 | Guide
+
+Sources: [Yield Dispatch](https://yielddispatch.com/news/3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929) | [docs\.api3\.org](https://docs.api3.org/curation/roles-and-operations.html)
+
 ## FBI warns US startups about fake venture investors demanding cryptocurrency
 
 The December 1 IC3 warning describes prolonged investment negotiations that lead to cryptocurrency collateral, wallet\-access or payment requests\.

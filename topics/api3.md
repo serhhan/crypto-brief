@@ -4,7 +4,11 @@ API3 governance, oracle services and developer tools, including AirnodeHub.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-9 distinct developments, newest first.
+10 distinct developments, newest first.
+
+- [Guide\: Who controls API3 Curation vault markets and allocations?](https://yielddispatch.com/news/3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929) | 2 Dec 2026 | Yield Dispatch
+
+  API3’s documented owner, curator, allocator and sentinel roles separate market configuration from rebalancing, with different timing for specified changes\.
 
 - [Api3 adds Solana follower\-attestation example to AirnodeHub repository](https://forkbrief.com/news/8f75a5ad-f276-47a3-8a00-b66f7f925c44?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=8f75a5ad-f276-47a3-8a00-b66f7f925c44) | 12 Nov 2026 | Fork Brief
 

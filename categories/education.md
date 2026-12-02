@@ -4,7 +4,11 @@ Practical explanations of crypto protocols, proposals and developer tools.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-22 distinct developments, newest first.
+23 distinct developments, newest first.
+
+- [Guide\: Who controls API3 Curation vault markets and allocations?](https://yielddispatch.com/news/3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3b6131e7-3ea3-4bca-8e6d-7e2ee51e1929) | 2 Dec 2026 | Yield Dispatch
+
+  API3’s documented owner, curator, allocator and sentinel roles separate market configuration from rebalancing, with different timing for specified changes\.
 
 - [Guide\: Why an Airnode response should stay a string until verification](https://tokenprimer.com/news/a6f5c4ed-2535-4d75-9741-5996743b8b5f?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=a6f5c4ed-2535-4d75-9741-5996743b8b5f) | 11 Nov 2026 | Token Primer
 
