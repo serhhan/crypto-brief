@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-83 distinct developments, newest first.
+84 distinct developments, newest first.
+
+- [Draft ERC\-8281 adds a receipt\-based observation commitment format](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | 2 Dec 2026 | Fork Brief
+
+  The December 1 repository merge defines a Draft proof envelope that selects an exact receipt log and separates committed bytes from application meaning\.
 
 - [Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | 1 Dec 2026 | Fork Brief
 

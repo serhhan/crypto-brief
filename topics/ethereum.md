@@ -4,7 +4,11 @@ Ethereum proposals, protocol changes and developer explainers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-67 distinct developments, newest first.
+68 distinct developments, newest first.
+
+- [Draft ERC\-8281 adds a receipt\-based observation commitment format](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | 2 Dec 2026 | Fork Brief
+
+  The December 1 repository merge defines a Draft proof envelope that selects an exact receipt log and separates committed bytes from application meaning\.
 
 - [EIP\-8526 draft adds a per\-type Keccak choice for SSZ Merkle trees](https://forkbrief.com/news/9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9fc85b1a-9a1c-4ac6-926f-a26b6a55b4b4) | 30 Nov 2026 | Fork Brief
 

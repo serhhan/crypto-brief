@@ -6,6 +6,14 @@ Updated 2 Dec 2026.
 
 [Dated edition](archive/2026-12-02.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Draft ERC\-8281 adds a receipt\-based observation commitment format
+
+The December 1 repository merge defines a Draft proof envelope that selects an exact receipt log and separates committed bytes from application meaning\.
+
+[Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | Published 2 Dec 2026
+
+Sources: [Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | [github\.com](https://github.com/ethereum/ERCs/pull/1788) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/ERCs/0986f3adf0f888f07df8d5be05e8a44c5bc38558/ERCS/erc-8281.md)
+
 ## Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations
 
 Anza’s November 30 bulletin separates Agave 4\.5 upgrade changes from inactive network feature gates, with build\-tool packaging and RPC migration consequences\.
@@ -13,14 +21,6 @@ Anza’s November 30 bulletin separates Agave 4\.5 upgrade changes from inactive
 [Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | Published 1 Dec 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | [www\.anza\.xyz](https://www.anza.xyz/blog/solana-mainnet-activation-update-agave-v4-5)
-
-## Zinder 0\.31\.0 requires wallet and explorer projection rebuilds
-
-Zinder 0\.31\.0 changes wallet schema and explorer view storage, separates view construction into a materializer, and requires matched native API components\.
-
-[Fork Brief](https://forkbrief.com/news/83d20cee-529e-44b7-ba26-0e4442fadce9?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=83d20cee-529e-44b7-ba26-0e4442fadce9) | Published 1 Dec 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/83d20cee-529e-44b7-ba26-0e4442fadce9?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=83d20cee-529e-44b7-ba26-0e4442fadce9) | [forum\.zcashcommunity\.com](https://forum.zcashcommunity.com/t/zf-engineering-update-november-17-30-2026/59803) | [github\.com](https://github.com/ZcashFoundation/zinder/releases/tag/v0.31.0)
 
 ## Tether announces USDT on Zero with USDT0 technology built into the token
 
