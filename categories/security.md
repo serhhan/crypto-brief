@@ -4,7 +4,11 @@ Reported exploits, vulnerabilities and the steps projects take in response.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-30 distinct developments, newest first.
+31 distinct developments, newest first.
+
+- [FBI warns US startups about fake venture investors demanding cryptocurrency](https://chainincident.com/news/4cb8d5b2-78cd-44f2-b32c-df37f673a913?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4cb8d5b2-78cd-44f2-b32c-df37f673a913) | 2 Dec 2026 | Chain Incident
+
+  The December 1 IC3 warning describes prolonged investment negotiations that lead to cryptocurrency collateral, wallet\-access or payment requests\.
 
 - [TRM Labs announces Beacon Concierge for verified law\-enforcement agencies](https://chainincident.com/news/9a99aa33-f442-4aec-9fc6-b09e5376aa5c?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=9a99aa33-f442-4aec-9fc6-b09e5376aa5c) | 13 Nov 2026 | Chain Incident
 
