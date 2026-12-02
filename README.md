@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 1 Dec 2026.
+Updated 2 Dec 2026.
 
-[Dated edition](archive/2026-12-01.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-12-02.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations
 
@@ -29,11 +29,3 @@ Tether says USDT is available on Zero with USDT0 Network technology integrated d
 [Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | Published 30 Nov 2026
 
 Sources: [Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | [tether\.io](https://tether.io/news/zero-blockchain-launches-with-usdt-from-day-0/) | [unchainedcrypto\.com](https://unchainedcrypto.com/tether-puts-cross-chain-transfers-inside-usdt-for-the-first-time-on-a-new-blockchain/)
-
-## Celo launches FX Alliance with currency dashboard planned for Q1 2027
-
-The new group names nine founding members and plans corridor\-level prices, spreads and liquidity reporting, while the dashboard and market report remain future deliverables\.
-
-[Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | Published 28 Nov 2026
-
-Sources: [Yield Dispatch](https://yielddispatch.com/news/3e389eec-7b45-473e-8f08-0019876e5828?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=3e389eec-7b45-473e-8f08-0019876e5828) | [celo\.org](https://celo.org/blog/celo-core-co.-launches-the-celo-fx-alliance-to-grow-onchain-fx-between-the-world%E2%80%99s-local-currencies)
