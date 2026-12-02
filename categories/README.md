@@ -10,5 +10,5 @@ Linked pages contain at least three distinct developments.
 - [DeFi and stablecoins](defi.md) | 46 distinct developments
 - [Technology](technology.md) | 84 distinct developments
 - [Security](security.md) | 31 distinct developments
-- [Regulation](regulation.md) | 48 distinct developments
+- [Regulation](regulation.md) | 49 distinct developments
 - [Guides and explainers](education.md) | 23 distinct developments

@@ -6,6 +6,14 @@ Updated 2 Dec 2026.
 
 [Dated edition](archive/2026-12-02.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Alpaca reports FINRA approval for tokenized\-stock custody and clearing
+
+Alpaca says the approval extends its clearing firm’s role from underlying shares to digital asset securities, while customer rollout remains subject to regulatory requirements\.
+
+[Chain Minute](https://chainminute.com/news/e3013f59-0564-47b0-a970-9c6b63a55113?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3013f59-0564-47b0-a970-9c6b63a55113) | Published 2 Dec 2026
+
+Sources: [Chain Minute](https://chainminute.com/news/e3013f59-0564-47b0-a970-9c6b63a55113?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3013f59-0564-47b0-a970-9c6b63a55113) | [alpaca\.markets](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)
+
 ## Guide\: Who controls API3 Curation vault markets and allocations?
 
 API3’s documented owner, curator, allocator and sentinel roles separate market configuration from rebalancing, with different timing for specified changes\.
@@ -29,14 +37,6 @@ The December 1 repository merge defines a Draft proof envelope that selects an e
 [Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | Published 2 Dec 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | [github\.com](https://github.com/ethereum/ERCs/pull/1788) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/ERCs/0986f3adf0f888f07df8d5be05e8a44c5bc38558/ERCS/erc-8281.md)
-
-## Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations
-
-Anza’s November 30 bulletin separates Agave 4\.5 upgrade changes from inactive network feature gates, with build\-tool packaging and RPC migration consequences\.
-
-[Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | Published 1 Dec 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | [www\.anza\.xyz](https://www.anza.xyz/blog/solana-mainnet-activation-update-agave-v4-5)
 
 ## Tether announces USDT on Zero with USDT0 technology built into the token
 

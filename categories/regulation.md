@@ -4,7 +4,11 @@ Crypto policy proposals, regulatory decisions and their reported effects.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-48 distinct developments, newest first.
+49 distinct developments, newest first.
+
+- [Alpaca reports FINRA approval for tokenized\-stock custody and clearing](https://chainminute.com/news/e3013f59-0564-47b0-a970-9c6b63a55113?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3013f59-0564-47b0-a970-9c6b63a55113) | 2 Dec 2026 | Chain Minute
+
+  Alpaca says the approval extends its clearing firm’s role from underlying shares to digital asset securities, while customer rollout remains subject to regulatory requirements\.
 
 - [South Korea’s FSC outlines stablecoin licensing in planned digital\-asset bill](https://yielddispatch.com/news/a41ebffa-73b8-45c8-8f0d-dbeb6278c8f1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=a41ebffa-73b8-45c8-8f0d-dbeb6278c8f1) | 26 Nov 2026 | Yield Dispatch
 
