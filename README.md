@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 2 Dec 2026.
+Updated 3 Dec 2026.
 
-[Dated edition](archive/2026-12-02.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-12-03.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## Alpaca reports FINRA approval for tokenized\-stock custody and clearing
 
