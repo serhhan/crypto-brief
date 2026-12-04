@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 3 Dec 2026.
+Updated 4 Dec 2026.
 
-[Dated edition](archive/2026-12-03.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-12-04.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## Alpaca reports FINRA approval for tokenized\-stock custody and clearing
 
@@ -38,10 +38,10 @@ The December 1 repository merge defines a Draft proof envelope that selects an e
 
 Sources: [Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | [github\.com](https://github.com/ethereum/ERCs/pull/1788) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/ERCs/0986f3adf0f888f07df8d5be05e8a44c5bc38558/ERCS/erc-8281.md)
 
-## Tether announces USDT on Zero with USDT0 technology built into the token
+## Anza’s Agave 4\.5 update flags separate build tools and RPC deprecations
 
-Tether says USDT is available on Zero with USDT0 Network technology integrated directly, using the USDT name across supported connections\. The release provides no route\-level fee schedule\.
+Anza’s November 30 bulletin separates Agave 4\.5 upgrade changes from inactive network feature gates, with build\-tool packaging and RPC migration consequences\.
 
-[Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | Published 30 Nov 2026
+[Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | Published 1 Dec 2026
 
-Sources: [Yield Dispatch](https://yielddispatch.com/news/34d7b1cf-72cd-455e-8f97-b96a34d45147?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=34d7b1cf-72cd-455e-8f97-b96a34d45147) | [tether\.io](https://tether.io/news/zero-blockchain-launches-with-usdt-from-day-0/) | [unchainedcrypto\.com](https://unchainedcrypto.com/tether-puts-cross-chain-transfers-inside-usdt-for-the-first-time-on-a-new-blockchain/)
+Sources: [Fork Brief](https://forkbrief.com/news/95cc1fd9-2bea-4304-b6aa-b3ba945b43d1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=95cc1fd9-2bea-4304-b6aa-b3ba945b43d1) | [www\.anza\.xyz](https://www.anza.xyz/blog/solana-mainnet-activation-update-agave-v4-5)
