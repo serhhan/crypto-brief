@@ -6,6 +6,14 @@ Updated 4 Dec 2026.
 
 [Dated edition](archive/2026-12-04.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## Ethereum draft proposes a separate cap on finality participants
+
+An unnumbered Core draft would limit finality duties through a balance\-ranked set and gradual churn, while retaining other validator duties\. The cap remains unspecified\.
+
+[Fork Brief](https://forkbrief.com/news/4d6b8a04-33c3-4b9c-8740-90c22a05ecad?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4d6b8a04-33c3-4b9c-8740-90c22a05ecad) | Published 4 Dec 2026
+
+Sources: [Fork Brief](https://forkbrief.com/news/4d6b8a04-33c3-4b9c-8740-90c22a05ecad?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4d6b8a04-33c3-4b9c-8740-90c22a05ecad) | [ethereum\-magicians\.org](https://ethereum-magicians.org/t/eip-0000-finality-participation-cap/30606) | [github\.com](https://github.com/ethereum/EIPs/pull/12809)
+
 ## Dunamu co\-founder Kim submits resignation; acceptance remains unconfirmed
 
 Upbit parent Dunamu confirmed receiving Kim Hyung\-nyon’s resignation notice, while acceptance remained unconfirmed amid the pending Naver Financial transaction\.
@@ -37,11 +45,3 @@ The December 1 IC3 warning describes prolonged investment negotiations that lead
 [Chain Incident](https://chainincident.com/news/4cb8d5b2-78cd-44f2-b32c-df37f673a913?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4cb8d5b2-78cd-44f2-b32c-df37f673a913) | Published 2 Dec 2026
 
 Sources: [Chain Incident](https://chainincident.com/news/4cb8d5b2-78cd-44f2-b32c-df37f673a913?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4cb8d5b2-78cd-44f2-b32c-df37f673a913) | [www\.ic3\.gov](https://www.ic3.gov/PSA/2026/PSA261201)
-
-## Draft ERC\-8281 adds a receipt\-based observation commitment format
-
-The December 1 repository merge defines a Draft proof envelope that selects an exact receipt log and separates committed bytes from application meaning\.
-
-[Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | Published 2 Dec 2026
-
-Sources: [Fork Brief](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | [github\.com](https://github.com/ethereum/ERCs/pull/1788) | [raw\.githubusercontent\.com](https://raw.githubusercontent.com/ethereum/ERCs/0986f3adf0f888f07df8d5be05e8a44c5bc38558/ERCS/erc-8281.md)

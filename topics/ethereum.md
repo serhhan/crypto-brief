@@ -4,7 +4,11 @@ Ethereum proposals, protocol changes and developer explainers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-68 distinct developments, newest first.
+69 distinct developments, newest first.
+
+- [Ethereum draft proposes a separate cap on finality participants](https://forkbrief.com/news/4d6b8a04-33c3-4b9c-8740-90c22a05ecad?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4d6b8a04-33c3-4b9c-8740-90c22a05ecad) | 4 Dec 2026 | Fork Brief
+
+  An unnumbered Core draft would limit finality duties through a balance\-ranked set and gradual churn, while retaining other validator duties\. The cap remains unspecified\.
 
 - [Draft ERC\-8281 adds a receipt\-based observation commitment format](https://forkbrief.com/news/022f006f-aec8-4ea4-81d2-3e28f7943718?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=022f006f-aec8-4ea4-81d2-3e28f7943718) | 2 Dec 2026 | Fork Brief
 
