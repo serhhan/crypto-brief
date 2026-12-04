@@ -4,7 +4,11 @@ Crypto market developments, exchange news and investment products.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-49 distinct developments, newest first.
+50 distinct developments, newest first.
+
+- [Dunamu co\-founder Kim submits resignation; acceptance remains unconfirmed](https://chainminute.com/news/de79f6d4-3db8-443e-804a-b3403228b32a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=de79f6d4-3db8-443e-804a-b3403228b32a) | 4 Dec 2026 | Chain Minute
+
+  Upbit parent Dunamu confirmed receiving Kim Hyung\-nyon’s resignation notice, while acceptance remained unconfirmed amid the pending Naver Financial transaction\.
 
 - [MEXC lists WBT for November 27 delisting in ST calendar](https://chainminute.com/news/dbe3c91c-278b-458e-a89c-1e28b6549f15?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=dbe3c91c-278b-458e-a89c-1e28b6549f15) | 27 Nov 2026 | Chain Minute
 
