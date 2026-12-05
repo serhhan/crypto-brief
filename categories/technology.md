@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-85 distinct developments, newest first.
+86 distinct developments, newest first.
+
+- [ERC721Custodied draft separates redemption locks from overdue custody fees](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | 5 Dec 2026 | Fork Brief
+
+  An unnumbered ERC\-721 proposal separates an asynchronous redemption lock from a timestamp\-based custody\-fee restriction, with different implications for indexers\.
 
 - [Ethereum draft proposes a separate cap on finality participants](https://forkbrief.com/news/4d6b8a04-33c3-4b9c-8740-90c22a05ecad?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4d6b8a04-33c3-4b9c-8740-90c22a05ecad) | 4 Dec 2026 | Fork Brief
 

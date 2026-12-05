@@ -6,13 +6,13 @@ Updated 5 Dec 2026.
 
 [Dated edition](archive/2026-12-05.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
-## Ethereum draft proposes a separate cap on finality participants
+## ERC721Custodied draft separates redemption locks from overdue custody fees
 
-An unnumbered Core draft would limit finality duties through a balance\-ranked set and gradual churn, while retaining other validator duties\. The cap remains unspecified\.
+An unnumbered ERC\-721 proposal separates an asynchronous redemption lock from a timestamp\-based custody\-fee restriction, with different implications for indexers\.
 
-[Fork Brief](https://forkbrief.com/news/4d6b8a04-33c3-4b9c-8740-90c22a05ecad?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4d6b8a04-33c3-4b9c-8740-90c22a05ecad) | Published 4 Dec 2026
+[Fork Brief](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | Published 5 Dec 2026
 
-Sources: [Fork Brief](https://forkbrief.com/news/4d6b8a04-33c3-4b9c-8740-90c22a05ecad?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=4d6b8a04-33c3-4b9c-8740-90c22a05ecad) | [ethereum\-magicians\.org](https://ethereum-magicians.org/t/eip-0000-finality-participation-cap/30606) | [github\.com](https://github.com/ethereum/EIPs/pull/12809)
+Sources: [Fork Brief](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | [ethereum\-magicians\.org](https://ethereum-magicians.org/t/draft-erc-custodied-physical-asset-redemption-erc721custodied/30611) | [github\.com](https://github.com/deucalionn/erc721-custodied/blob/851e9bc110d4dca4577ac6ef85d256666b223164/ERC-DRAFT.md)
 
 ## Dunamu co\-founder Kim submits resignation; acceptance remains unconfirmed
 
