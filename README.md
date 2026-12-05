@@ -6,13 +6,13 @@ Updated 5 Dec 2026.
 
 [Dated edition](archive/2026-12-05.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
-## ERC721Custodied draft separates redemption locks from overdue custody fees
+## Swarm Task Recruitment draft separates team seats from action permissions
 
-An unnumbered ERC\-721 proposal separates an asynchronous redemption lock from a timestamp\-based custody\-fee restriction, with different implications for indexers\.
+An open ERC proposal records task\-specific assents and placement receipts separately from team membership, with per\-action authorization and explicit terms versions\.
 
-[Fork Brief](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | Published 5 Dec 2026
+[Fork Brief](https://forkbrief.com/news/c9da0eb5-1d91-4746-a200-fedb6af92b2a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=c9da0eb5-1d91-4746-a200-fedb6af92b2a) | Published 5 Dec 2026
 
-Sources: [Fork Brief](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | [ethereum\-magicians\.org](https://ethereum-magicians.org/t/draft-erc-custodied-physical-asset-redemption-erc721custodied/30611) | [github\.com](https://github.com/deucalionn/erc721-custodied/blob/851e9bc110d4dca4577ac6ef85d256666b223164/ERC-DRAFT.md)
+Sources: [Fork Brief](https://forkbrief.com/news/c9da0eb5-1d91-4746-a200-fedb6af92b2a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=c9da0eb5-1d91-4746-a200-fedb6af92b2a) | [ethereum\-magicians\.org](https://ethereum-magicians.org/t/draft-erc-swarm-task-recruitment-calls-rounds-assents-and-placement-receipts-that-bind-a-task-version-to-the-seats-of-a-swarm/30609) | [github\.com](https://github.com/garyyang-finchip/ERCs/blob/5ec3fd9660fb650990e99b697a22d1dd49617da6/ERCS/erc-9999.md)
 
 ## Dunamu co\-founder Kim submits resignation; acceptance remains unconfirmed
 

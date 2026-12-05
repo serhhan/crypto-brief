@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-86 distinct developments, newest first.
+87 distinct developments, newest first.
+
+- [Swarm Task Recruitment draft separates team seats from action permissions](https://forkbrief.com/news/c9da0eb5-1d91-4746-a200-fedb6af92b2a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=c9da0eb5-1d91-4746-a200-fedb6af92b2a) | 5 Dec 2026 | Fork Brief
+
+  An open ERC proposal records task\-specific assents and placement receipts separately from team membership, with per\-action authorization and explicit terms versions\.
 
 - [ERC721Custodied draft separates redemption locks from overdue custody fees](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | 5 Dec 2026 | Fork Brief
 
