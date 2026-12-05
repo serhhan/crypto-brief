@@ -4,7 +4,11 @@ Crypto policy proposals, regulatory decisions and their reported effects.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-49 distinct developments, newest first.
+50 distinct developments, newest first.
+
+- [FinCEN extends MEXC transfer\-order effective date to January 9](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | 5 Dec 2026 | Chain Minute
+
+  A December 4 amendment moves the MEXC Global order’s effective date from December 10 to January 9, 2027, while preserving its other provisions\.
 
 - [Alpaca reports FINRA approval for tokenized\-stock custody and clearing](https://chainminute.com/news/e3013f59-0564-47b0-a970-9c6b63a55113?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3013f59-0564-47b0-a970-9c6b63a55113) | 2 Dec 2026 | Chain Minute
 

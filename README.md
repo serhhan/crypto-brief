@@ -6,6 +6,14 @@ Updated 5 Dec 2026.
 
 [Dated edition](archive/2026-12-05.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
+## FinCEN extends MEXC transfer\-order effective date to January 9
+
+A December 4 amendment moves the MEXC Global order’s effective date from December 10 to January 9, 2027, while preserving its other provisions\.
+
+[Chain Minute](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | Published 5 Dec 2026
+
+Sources: [Chain Minute](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | [www\.fincen\.gov](https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/) | [www\.fincen\.gov](https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf)
+
 ## Swarm Task Recruitment draft separates team seats from action permissions
 
 An open ERC proposal records task\-specific assents and placement receipts separately from team membership, with per\-action authorization and explicit terms versions\.
@@ -21,14 +29,6 @@ Upbit parent Dunamu confirmed receiving Kim Hyung\-nyon’s resignation notice, 
 [Chain Minute](https://chainminute.com/news/de79f6d4-3db8-443e-804a-b3403228b32a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=de79f6d4-3db8-443e-804a-b3403228b32a) | Published 4 Dec 2026
 
 Sources: [Chain Minute](https://chainminute.com/news/de79f6d4-3db8-443e-804a-b3403228b32a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=de79f6d4-3db8-443e-804a-b3403228b32a) | [biz\.chosun\.com](https://biz.chosun.com/stock/finance/2026/12/03/KP3YYNHDJRDENIGFRZW2VGAOPE/) | [www\.yna\.co\.kr](https://www.yna.co.kr/view/AKR20261203161100002)
-
-## Alpaca reports FINRA approval for tokenized\-stock custody and clearing
-
-Alpaca says the approval extends its clearing firm’s role from underlying shares to digital asset securities, while customer rollout remains subject to regulatory requirements\.
-
-[Chain Minute](https://chainminute.com/news/e3013f59-0564-47b0-a970-9c6b63a55113?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3013f59-0564-47b0-a970-9c6b63a55113) | Published 2 Dec 2026
-
-Sources: [Chain Minute](https://chainminute.com/news/e3013f59-0564-47b0-a970-9c6b63a55113?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=e3013f59-0564-47b0-a970-9c6b63a55113) | [alpaca\.markets](https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/)
 
 ## Guide\: Who controls API3 Curation vault markets and allocations?
 
