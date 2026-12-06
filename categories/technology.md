@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-87 distinct developments, newest first.
+88 distinct developments, newest first.
+
+- [EIP\-6404 revision consolidates native SSZ transaction definitions](https://forkbrief.com/news/ea515ac6-bf70-4796-bf98-0da109db6c9a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=ea515ac6-bf70-4796-bf98-0da109db6c9a) | 6 Dec 2026 | Fork Brief
+
+  A December 5 draft revision brings native SSZ payloads into EIP\-6404 and generalizes EIP\-6493’s signing helper, with matching receipt references\.
 
 - [Swarm Task Recruitment draft separates team seats from action permissions](https://forkbrief.com/news/c9da0eb5-1d91-4746-a200-fedb6af92b2a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=c9da0eb5-1d91-4746-a200-fedb6af92b2a) | 5 Dec 2026 | Fork Brief
 

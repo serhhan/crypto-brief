@@ -4,7 +4,11 @@ Ethereum proposals, protocol changes and developer explainers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-70 distinct developments, newest first.
+71 distinct developments, newest first.
+
+- [EIP\-6404 revision consolidates native SSZ transaction definitions](https://forkbrief.com/news/ea515ac6-bf70-4796-bf98-0da109db6c9a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=ea515ac6-bf70-4796-bf98-0da109db6c9a) | 6 Dec 2026 | Fork Brief
+
+  A December 5 draft revision brings native SSZ payloads into EIP\-6404 and generalizes EIP\-6493’s signing helper, with matching receipt references\.
 
 - [ERC721Custodied draft separates redemption locks from overdue custody fees](https://forkbrief.com/news/1d9e8bb4-0862-47cb-8c07-bcd263eddc48?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=1d9e8bb4-0862-47cb-8c07-bcd263eddc48) | 5 Dec 2026 | Fork Brief
 
