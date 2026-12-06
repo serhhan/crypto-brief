@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-89 distinct developments, newest first.
+90 distinct developments, newest first.
+
+- [ERC\-8547 revision requires agent\-log completeness checks to name their source](https://forkbrief.com/news/f0be1f66-5793-4592-98cb-79e80e0201c7?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=f0be1f66-5793-4592-98cb-79e80e0201c7) | 6 Dec 2026 | Fork Brief
+
+  A December 6 draft revision limits completeness results to a declared activity source and requires unchecked logs to remain unknown\.
 
 - [ERC\-8546 draft proposes typed receipts for security\-token actions](https://forkbrief.com/news/5db80ec5-2bac-4370-a808-496008d5d2db?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=5db80ec5-2bac-4370-a808-496008d5d2db) | 6 Dec 2026 | Fork Brief
 
