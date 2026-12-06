@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-88 distinct developments, newest first.
+89 distinct developments, newest first.
+
+- [ERC\-8546 draft proposes typed receipts for security\-token actions](https://forkbrief.com/news/5db80ec5-2bac-4370-a808-496008d5d2db?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=5db80ec5-2bac-4370-a808-496008d5d2db) | 6 Dec 2026 | Fork Brief
+
+  The open TRUST proposal defines case\-linked commands, recomputable receipts and separate policy\-rejection and dependency\-failure errors for fungible security tokens\.
 
 - [EIP\-6404 revision consolidates native SSZ transaction definitions](https://forkbrief.com/news/ea515ac6-bf70-4796-bf98-0da109db6c9a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=ea515ac6-bf70-4796-bf98-0da109db6c9a) | 6 Dec 2026 | Fork Brief
 
