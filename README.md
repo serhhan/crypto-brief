@@ -2,9 +2,9 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 6 Dec 2026.
+Updated 7 Dec 2026.
 
-[Dated edition](archive/2026-12-06.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-12-07.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
 
 ## ERC\-8547 revision requires agent\-log completeness checks to name their source
 
