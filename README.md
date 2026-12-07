@@ -29,11 +29,3 @@ A December 4 amendment moves the MEXC Global order’s effective date from Decem
 [Chain Minute](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | Published 5 Dec 2026
 
 Sources: [Chain Minute](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | [www\.fincen\.gov](https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/) | [www\.fincen\.gov](https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf)
-
-## Dunamu co\-founder Kim submits resignation; acceptance remains unconfirmed
-
-Upbit parent Dunamu confirmed receiving Kim Hyung\-nyon’s resignation notice, while acceptance remained unconfirmed amid the pending Naver Financial transaction\.
-
-[Chain Minute](https://chainminute.com/news/de79f6d4-3db8-443e-804a-b3403228b32a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=de79f6d4-3db8-443e-804a-b3403228b32a) | Published 4 Dec 2026
-
-Sources: [Chain Minute](https://chainminute.com/news/de79f6d4-3db8-443e-804a-b3403228b32a?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=de79f6d4-3db8-443e-804a-b3403228b32a) | [biz\.chosun\.com](https://biz.chosun.com/stock/finance/2026/12/03/KP3YYNHDJRDENIGFRZW2VGAOPE/) | [www\.yna\.co\.kr](https://www.yna.co.kr/view/AKR20261203161100002)
