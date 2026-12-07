@@ -4,7 +4,11 @@ Protocol proposals, network upgrades and tools for blockchain developers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-90 distinct developments, newest first.
+91 distinct developments, newest first.
+
+- [Account Facts draft adds code\-first reporting for EIP\-7702 delegations](https://forkbrief.com/news/04b79d94-9c5d-4972-8b8c-d0a871aef19e?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=04b79d94-9c5d-4972-8b8c-d0a871aef19e) | 7 Dec 2026 | Fork Brief
+
+  An unnumbered ERC draft adds an EIP\-7702 runtime\-code check before interface\-based account labeling, while remaining open and unmerged\.
 
 - [ERC\-8547 revision requires agent\-log completeness checks to name their source](https://forkbrief.com/news/f0be1f66-5793-4592-98cb-79e80e0201c7?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=f0be1f66-5793-4592-98cb-79e80e0201c7) | 6 Dec 2026 | Fork Brief
 
