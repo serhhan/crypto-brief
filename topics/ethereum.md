@@ -4,7 +4,11 @@ Ethereum proposals, protocol changes and developer explainers.
 
 [Latest edition](../README.md) · [Archive](../archive/) · [Categories](../categories/README.md) · [Topics](../topics/README.md)
 
-74 distinct developments, newest first.
+75 distinct developments, newest first.
+
+- [EIP\-8317 draft adds fixed\-array encoding to contract storage descriptors](https://forkbrief.com/news/43898c5e-71c8-40b1-9ec2-b055a1fa86c7?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=43898c5e-71c8-40b1-9ec2-b055a1fa86c7) | 8 Dec 2026 | Fork Brief
+
+  A December 6 draft revision adds inplace\_array, requires a common value field and specifies language\-specific array storage rules\.
 
 - [Account Facts draft adds code\-first reporting for EIP\-7702 delegations](https://forkbrief.com/news/04b79d94-9c5d-4972-8b8c-d0a871aef19e?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=04b79d94-9c5d-4972-8b8c-d0a871aef19e) | 7 Dec 2026 | Fork Brief
 
