@@ -29,11 +29,3 @@ A December 6 draft revision limits completeness results to a declared activity s
 [Fork Brief](https://forkbrief.com/news/f0be1f66-5793-4592-98cb-79e80e0201c7?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=f0be1f66-5793-4592-98cb-79e80e0201c7) | Published 6 Dec 2026
 
 Sources: [Fork Brief](https://forkbrief.com/news/f0be1f66-5793-4592-98cb-79e80e0201c7?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=f0be1f66-5793-4592-98cb-79e80e0201c7) | [github\.com](https://github.com/alextitonis/ERCs/blob/f02f728049cc1ff2458564741e8c243630d6a1db/ERCS/erc-8547.md) | [github\.com](https://github.com/alextitonis/ERCs/commit/e2a728ee048587b89f18f64aaeeb5c8c039f541b)
-
-## FinCEN extends MEXC transfer\-order effective date to January 9
-
-A December 4 amendment moves the MEXC Global order’s effective date from December 10 to January 9, 2027, while preserving its other provisions\.
-
-[Chain Minute](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | Published 5 Dec 2026
-
-Sources: [Chain Minute](https://chainminute.com/news/374ee403-bbc7-4f4d-9f6a-eded2e12aee1?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=374ee403-bbc7-4f4d-9f6a-eded2e12aee1) | [www\.fincen\.gov](https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/) | [www\.fincen\.gov](https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf)
