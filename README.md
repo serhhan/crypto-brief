@@ -2,9 +2,17 @@
 
 Source-linked crypto news covering DeFi, stablecoins, Ethereum and protocol governance.
 
-Updated 7 Dec 2026.
+Updated 8 Dec 2026.
 
-[Dated edition](archive/2026-12-07.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+[Dated edition](archive/2026-12-08.md) · [Archive](archive/) · [Categories](categories/README.md) · [Topics](topics/README.md)
+
+## Paxos announces PATH for native USDG and PAXG transfers across chains
+
+Paxos describes an issuer\-attested burn\-and\-mint protocol for USDG and PAXG, with developer interfaces and destination screening\.
+
+[Yield Dispatch](https://yielddispatch.com/news/175636f8-a485-4baf-abbf-8b1aee4e1602?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=175636f8-a485-4baf-abbf-8b1aee4e1602) | Published 8 Dec 2026
+
+Sources: [Yield Dispatch](https://yielddispatch.com/news/175636f8-a485-4baf-abbf-8b1aee4e1602?utm_source=github&utm_medium=referral&utm_campaign=crypto_brief&utm_content=175636f8-a485-4baf-abbf-8b1aee4e1602) | [www\.paxos\.com](https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets)
 
 ## Account Facts draft adds code\-first reporting for EIP\-7702 delegations
 
